@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>포트폴리오</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="layout">
+    <!-- 좌측 사이드바 -->
+    <aside class="sidebar">
+      <div class="sidebar-inner">
+        <div class="logo">Portfolio</div>
+        <nav class="nav">
+          <a href="#about" class="nav-link active">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- 우측 메인 영역 -->
+    <main class="content">
+      <!-- About 섹션 -->
+      <section id="about" class="section">
+        <h1 class="section-title">About</h1>
+
+        <div class="about-grid">
+          <div class="about-info">
+            <p><strong>이름</strong> : 정은샘</p>
+            <p><strong>전공</strong> : 컴퓨터정보공학과</p>
+            <p><strong>한줄 소개</strong> : 편리한 기능을 만들고자 하는 개발자를 꿈꾸고 있습니다.</p>
+          </div>
+
+          <div class="about-photo">
+            <img src="images/증사.jpg" alt="증사" class="profile-photo">
+          </div>
+        </div>
+
+        <div class="about-detail">
+          <!-- TODO: 성장과정 / 성격 / 지원동기 / 향후계획 -->
+          <h2>자기소개</h2>
+          <h3>성장과정</h3>
+          <p>컴퓨터 조립과 간단한 자동화를 흥미로 느끼며 자연스럽게 IT 분야에 관심을 가지게 되었습니다.<br>
+            전공 과정에서는 웹과 모바일 개발을 중심으로 다양한 프로젝트를 경험하며 기초를 다졌습니다.<br>
+            실습과 결과물을 통해 사용자에게 도움이 되는 기능을 만드는 것에 보람을 느꼈습니다.</p>
+
+          <h3>성격의 장단점</h3>
+          <p>문제를 끝까지 해결하려는 끈기가 있어 새로운 기술을 배울 때 빠르게 적용하는 편입니다.<br>
+            반면 완성도를 높이려는 성향 때문에 시간이 오래 걸릴 때가 있어 우선순위를 두며 조절하고 있습니다.<br>
+            팀 작업에서는 맡은 역할을 명확히 정리하고 꾸준히 진행 상황을 공유하려 노력합니다.</p>
+
+          <h3>지원동기</h3>
+          <p>사용자가 편하게 쓸 수 있는 서비스를 만드는 과정이 매력적으로 느껴져 웹·모바일 개발을 선택했습니다.<br>
+            학습한 기술들을 실제 프로젝트에 적용하며 기능 구조와 UX의 중요성을 깨달았습니다.<br>
+            이 경험을 기반으로 더 나은 서비스를 만들고 싶어 개발자로서의 역량을 확장하고자 합니다.</p>
+
+          <h3>향후 계획</h3>
+          <p>백엔드를 중심으로 서비스 구조와 데이터 흐름을 탄탄하게 이해하는 것을 목표로 하고 있습니다.<br>
+            프론트엔드 영역도 함께 익혀 전체적인 서비스 흐름을 설계할 수 있는 개발자로 성장하고자 합니다.<br>
+            프로젝트 경험을 꾸준히 쌓으며 완성도 높은 서비스를 만드는 것을 최종 목표로 하고 있습니다.</p>
+        </div>
+      </section>
+
+      <!-- Skills 섹션 -->
+      <section id="skills" class="section">
+        <h1 class="section-title">Skills</h1>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h2>Backend</h2>
+            <ul>
+              <li><strong>Java / Spring Boot</strong> – CRUD 기능 개발과 MVC 구조 설계 경험</li>
+              <li><strong>MySQL / MongoDB / SQL</strong> – 데이터 모델링, 테이블/컬렉션 설계 및 데이터 CRUD 구현</li>
+              <li><strong>Python</strong> – 간단한 자동화 스크립트 작성 및 데이터 처리 실습</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h2>Frontend</h2>
+            <ul>
+              <li><strong>HTML / CSS</strong> – 반응형 레이아웃 구성 및 기본적인 UI 스타일링</li>
+              <li><strong>JavaScript</strong> – DOM 조작, 이벤트 처리 등 인터랙션 구현</li>
+              <li><strong>Next.js</strong> – 페이지 라우팅 및 API 연동 기반의 웹 페이지 제작</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h2>Tools</h2>
+            <ul>
+              <!-- <li><strong>Git / GitHub</strong> – 설명 자리</li> -->
+              <li><strong>Figma</strong> – 웹페이지 와이어프레임 및 UI 시안 제작</li>
+              <li><strong>Vercel</strong> – 정적 웹사이트 배포 경험</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h2>DB</h2>
+            <ul>
+              <li><strong>MySQL</strong> – 테이블 설계, 기본 쿼리 작성, 데이터 관리</li>
+              <li><strong>MongoDB</strong> – 문서 기반 데이터 구조 설계 및 CRUD 구현</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects 섹션 -->
+      <section id="projects" class="section">
+        <h1 class="section-title">Projects</h1>
+
+        <div class="project-list">
+          <article class="project-card">
+            <h2>프로젝트명: 영화 &amp; 도서 리뷰 웹사이트</h2>
+            <p><strong>기간:</strong> 2025.03 ~ 2025.06</p>
+            <p><strong>사용 기술:</strong> Next.js, MongoDB, API</p>
+            <p><strong>역할:</strong> 전체 기능 설계, 프론트엔드 개발, API 연동 등</p>
+            <p class="project-desc">
+              영화와 도서 정보를 조회하고 리뷰를 작성·관리할 수 있는 웹사이트입니다. <br>
+              리뷰 CRUD, 즐겨찾기, 검색 기능을 구현했으며 외부 API를 연동해 데이터를 불러오는 구조를 만들었습니다.
+            </p>
+          </article>
+
+          <article class="project-card">
+            <h2>프로젝트명: iOS 일정 관리 앱 (MyRoutine)</h2>
+            <p><strong>기간:</strong> 2024.08 ~ 2024.12</p>
+            <p><strong>사용 기술:</strong> Swift, Xcode</p>
+            <p><strong>역할:</strong> UI 설계, 일정 CRUD, 알림 기능 구현</p>
+            <p class="project-desc">
+              일정을 등록하고 하루 루틴을 관리할 수 있는 iOS 앱입니다.  <br>
+              일정 CRUD 기능과 알림 기능을 구현했으며 로컬 저장 구조를 설계했습니다.  
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contact 섹션 -->
+      <section id="contact" class="section">
+        <h1 class="section-title">Contact</h1>
+        <p><strong>Email</strong> : kjl5828@naver.com</p>
+        <!-- <p><strong>GitHub</strong> : https://github.com/username</p> -->
+        <p class="contact-msg">
+          방문해 주셔서 감사합니다. 함께 일할 기회를 기다리고 있습니다.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
